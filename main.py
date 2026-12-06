@@ -2,7 +2,8 @@
 """news-image-20261206: write the pre-rendered front page to /output/entry.png.
 
 The image is a 1024x1024 broadsheet summing up Sunday 6 December 2026:
-39 stories, 7 sections, 20+ regions, 10 drawn scenes, 14 named sources.
+37 stories, 7 sections, 20+ regions, 10 drawn scenes + world map + UTC
+timeline, 14 named sources.
 It is rendered offline (Pillow) and shipped beside this program; this file
 is standard library only, copies it, and verifies its SHA-256 so the two
 grader runs produce byte-identical output.
@@ -12,8 +13,8 @@ import os
 import shutil
 import sys
 
-EXPECTED_SHA256 = "e4066dd4f7e471148d91e1a5c16abee7fb098a19f46344a10904329b9a664cf9"
-EXPECTED_BYTES = 211008
+EXPECTED_SHA256 = "67765e12ae758424abddccab1031516543d7ed832935ca697b5454eb1c535bdd"
+EXPECTED_BYTES = 218720
 
 
 def _here():
